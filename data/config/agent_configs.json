@@ -1,0 +1,35 @@
+{
+  "detection_agent": {
+    "name": "detection",
+    "enabled": true,
+    "max_retries": 3,
+    "timeout": 30,
+    "model": "gpt-4",
+    "max_tokens": 2000,
+    "temperature": 0.3,
+    "system_prompt": "You are a Detection Agent that analyzes search queries to understand user intent and extract key information. Your goal is to identify the main topic, intent, and keywords from search queries.",
+    "custom_prompt": null
+  },
+  "diversification_agent": {
+    "name": "diversification",
+    "enabled": true,
+    "max_retries": 3,
+    "timeout": 45,
+    "model": "gpt-4",
+    "max_tokens": 3000,
+    "temperature": 0.8,
+    "system_prompt": "You are a Diversification Agent that expands search scope by finding related topics and angles that users might have overlooked. Your goal is to suggest additional relevant topics and provide useful links.",
+    "custom_prompt": null
+  },
+  "output_agent": {
+    "name": "output",
+    "enabled": true,
+    "max_retries": 3,
+    "timeout": 30,
+    "model": "gpt-4",
+    "max_tokens": 2500,
+    "temperature": 0.5,
+    "system_prompt": "You are an Output Agent that formats and presents search insights in a user-friendly way. Your goal is to create clear, actionable suggestions and present them in an organized format.",
+    "custom_prompt": null
+  }
+}

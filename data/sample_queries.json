@@ -1,0 +1,66 @@
+{
+  "education_queries": [
+    {
+      "query": "how to get admission abroad",
+      "expected_topic": "study abroad admissions",
+      "expected_intent": "education",
+      "expected_keywords": ["admission", "abroad", "study", "university"]
+    },
+    {
+      "query": "scholarships for international students",
+      "expected_topic": "international student scholarships",
+      "expected_intent": "education",
+      "expected_keywords": ["scholarships", "international", "students", "funding"]
+    },
+    {
+      "query": "best universities in Europe for computer science",
+      "expected_topic": "European universities computer science",
+      "expected_intent": "education",
+      "expected_keywords": ["universities", "Europe", "computer science", "best"]
+    }
+  ],
+  "travel_queries": [
+    {
+      "query": "cheap flights to Japan",
+      "expected_topic": "budget travel to Japan",
+      "expected_intent": "travel",
+      "expected_keywords": ["cheap", "flights", "Japan", "travel"]
+    },
+    {
+      "query": "best time to visit Paris",
+      "expected_topic": "Paris travel timing",
+      "expected_intent": "travel",
+      "expected_keywords": ["best time", "visit", "Paris", "travel"]
+    }
+  ],
+  "technology_queries": [
+    {
+      "query": "latest AI developments 2024",
+      "expected_topic": "AI developments 2024",
+      "expected_intent": "technology",
+      "expected_keywords": ["AI", "developments", "2024", "latest"]
+    },
+    {
+      "query": "how to learn machine learning",
+      "expected_topic": "machine learning education",
+      "expected_intent": "technology",
+      "expected_keywords": ["learn", "machine learning", "education"]
+    }
+  ],
+  "health_queries": [
+    {
+      "query": "meditation techniques for stress relief",
+      "expected_topic": "meditation stress relief",
+      "expected_intent": "health",
+      "expected_keywords": ["meditation", "techniques", "stress", "relief"]
+    }
+  ],
+  "shopping_queries": [
+    {
+      "query": "best laptops under 1000 dollars",
+      "expected_topic": "budget laptop recommendations",
+      "expected_intent": "shopping",
+      "expected_keywords": ["best", "laptops", "under 1000", "dollars"]
+    }
+  ]
+}
